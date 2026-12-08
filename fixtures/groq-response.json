@@ -1,0 +1,6 @@
+{
+  "choices": [{
+    "finish_reason": "stop",
+    "message": {"content": "{\"service\":\"branding\",\"budget_inr\":150000,\"timeline_days\":21,\"company\":\"Demo Studio\",\"summary\":\"Demo Studio needs branding for a product launch.\"}"}
+  }]
+}

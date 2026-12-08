@@ -1,0 +1,4 @@
+PASS registered node parameters: leadflow-errors.json
+PASS registered node parameters: leadflow-live.json
+PASS registered node parameters: leadflow-offline-demo.json
+Checked 18 nodes against installed n8n 2.50.8. Credential authorization is not checked.

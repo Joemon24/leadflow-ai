@@ -1,0 +1,31 @@
+{
+  "image": "docker.n8n.io/n8nio/n8n:2.50.8",
+  "importedWorkflows": 3,
+  "status": "success",
+  "finished": true,
+  "demo": {
+    "mode": "SIMULATED — no API calls",
+    "extraction": "fixture, not live AI",
+    "crm": "in-memory fixture, not Google Sheets",
+    "gmail": "preview only, not a Gmail draft",
+    "row": {
+      "lead_key": "asha@example.com",
+      "name": "Asha Demo",
+      "email": "asha@example.com",
+      "company": "Demo Studio",
+      "service": "branding",
+      "budget_inr": 150000,
+      "timeline_days": 21,
+      "summary": "Demo Studio needs branding for a product launch.",
+      "score": 100,
+      "priority": "hot",
+      "reasons": "service_fit:+30; budget>=100000:+40; timeline<=30:+20; company:+10",
+      "status": "pending_review",
+      "draft_subject": "Your marketing enquiry — next steps",
+      "draft_body": "Hello Asha Demo,\n\nThank you for your enquiry about branding. We would be happy to discuss your goals and requirements. Could you share a suitable time for a brief discovery call?\n\nOur team will confirm scope, availability and pricing after reviewing your requirements.\n\nBest regards,\nThe agency team"
+    },
+    "duplicateSuppressed": true
+  },
+  "network": "none",
+  "liveIntegrationsTested": false
+}

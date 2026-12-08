@@ -1,0 +1,8 @@
+{
+  "name": "leadflow-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "bun scripts/build.ts", "test": "bun test", "verify": "bun run build && bun test"},
+  "devDependencies": {}
+}

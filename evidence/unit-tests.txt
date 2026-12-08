@@ -1,0 +1,52 @@
+bun test v1.4.5 (a7733435c)
+
+tests/core.test.ts:
+(pass) Webhook trust boundary > valid fixture normalizes email [3.49ms]
+(pass) Webhook trust boundary > missingName [1.58ms]
+(pass) Webhook trust boundary > emptyName [0.02ms]
+(pass) Webhook trust boundary > longName
+(pass) Webhook trust boundary > invalidEmail
+(pass) Webhook trust boundary > headerInjection
+(pass) Webhook trust boundary > longEmail
+(pass) Webhook trust boundary > shortMessage
+(pass) Webhook trust boundary > longMessage
+(pass) Webhook trust boundary > noConsent
+(pass) Webhook trust boundary > stringConsent
+(pass) Webhook trust boundary > null and array body rejected [0.04ms]
+(pass) Webhook trust boundary > untrusted fields cannot override email key or scoring [0.10ms]
+(pass) LLM request and response boundary > strict schema and supported model are explicit [0.06ms]
+(pass) LLM request and response boundary > fixture parses [2.13ms]
+(pass) LLM request and response boundary > extra [0.09ms]
+(pass) LLM request and response boundary > missing
+(pass) LLM request and response boundary > badService
+(pass) LLM request and response boundary > negative
+(pass) LLM request and response boundary > stringNumber
+(pass) LLM request and response boundary > largeNumber
+(pass) LLM request and response boundary > emptySummary
+(pass) LLM request and response boundary > largeSummary
+(pass) LLM request and response boundary > badCompany
+(pass) LLM request and response boundary > array
+(pass) LLM request and response boundary > non JSON fails closed [0.64ms]
+(pass) LLM request and response boundary > truncation and refusals fail closed [0.03ms]
+(pass) Deterministic scoring and safe CRM values > hot fixture scores 100 [0.06ms]
+(pass) Deterministic scoring and safe CRM values > unknown facts score zero [0.01ms]
+(pass) Deterministic scoring and safe CRM values > budget boundary 0 [0.01ms]
+(pass) Deterministic scoring and safe CRM values > budget boundary 1
+(pass) Deterministic scoring and safe CRM values > budget boundary 29999
+(pass) Deterministic scoring and safe CRM values > budget boundary 30000
+(pass) Deterministic scoring and safe CRM values > budget boundary 99999
+(pass) Deterministic scoring and safe CRM values > budget boundary 100000
+(pass) Deterministic scoring and safe CRM values > warm threshold
+(pass) Deterministic scoring and safe CRM values > deterministic repeat
+(pass) Deterministic scoring and safe CRM values > null timeline does not count as zero days
+(pass) Deterministic scoring and safe CRM values > formula-like cells escaped [0.24ms]
+(pass) Deterministic scoring and safe CRM values > draft uses validated recipient identity and no invented price [0.48ms]
+(pass) Deterministic scoring and safe CRM values > duplicate survives casing and whitespace [0.11ms]
+(pass) Deterministic scoring and safe CRM values > empty result allows new lead
+(pass) Deterministic scoring and safe CRM values > different email is not a duplicate
+(pass) Export safety > live graph guards integrations and never sends [1.91ms]
+
+ 44 pass
+ 0 fail
+ 77 expect() calls
+Ran 44 tests across 1 file. [29.00ms]

@@ -1,0 +1,78 @@
+{
+  "mode": "REAL n8n graph execution, SIMULATED APIs and webhook transport",
+  "results": [
+    {
+      "scenario": "new",
+      "status": "passed",
+      "result": {
+        "http_status": 201,
+        "body": {
+          "status": "draft_created",
+          "score": 100,
+          "priority": "hot",
+          "draft_id": "SIMULATED-draft-id",
+          "human_review_required": true
+        }
+      },
+      "reachedNodes": [
+        "Lead webhook",
+        "Synthetic request",
+        "Validate lead",
+        "Valid input?",
+        "Find duplicate",
+        "Check duplicate",
+        "Already recorded?",
+        "Build Groq request",
+        "Groq extraction",
+        "Validate and score",
+        "Reserve CRM row",
+        "Create Gmail draft",
+        "Accepted response"
+      ]
+    },
+    {
+      "scenario": "invalid",
+      "status": "passed",
+      "result": {
+        "http_status": 400,
+        "body": {
+          "status": "rejected",
+          "error": "Provide valid name, email, message (10–4000 chars), and consent: true"
+        }
+      },
+      "reachedNodes": [
+        "Lead webhook",
+        "Synthetic request",
+        "Validate lead",
+        "Valid input?",
+        "Reject input"
+      ]
+    },
+    {
+      "scenario": "duplicate",
+      "status": "passed",
+      "result": {
+        "http_status": 200,
+        "body": {
+          "status": "duplicate",
+          "message": "Already recorded; no draft created. Reconcile pending CRM entries manually."
+        }
+      },
+      "reachedNodes": [
+        "Lead webhook",
+        "Synthetic request",
+        "Validate lead",
+        "Valid input?",
+        "Find duplicate",
+        "Check duplicate",
+        "Already recorded?",
+        "Duplicate response"
+      ]
+    },
+    {
+      "scenario": "bad-model",
+      "status": "passed",
+      "observed": "MODEL_INCOMPLETE; downstream side effects stopped"
+    }
+  ]
+}
